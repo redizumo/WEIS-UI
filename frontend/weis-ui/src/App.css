@@ -1,0 +1,312 @@
+.App {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 레거시 스타일들 - 새 레이아웃에서는 사용하지 않음 */
+.app-title-legacy {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.app-title h1 {
+  font-size: 3rem;
+  margin: 20px 0 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  color: var(--color-text);
+}
+
+.app-title p {
+  font-size: 1.2rem;
+  margin: 0;
+  opacity: 0.9;
+  color: var(--color-text-secondary);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.server-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(76, 175, 80, 0.2);
+  border: 1px solid rgba(76, 175, 80, 0.5);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  color: var(--color-success);
+}
+
+.status-indicator {
+  font-size: 1rem;
+}
+
+.navigation {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-btn {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 12px 20px;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.nav-btn:hover {
+  background: var(--color-surface-hover);
+  transform: translateY(-2px);
+}
+
+.nav-btn.active {
+  background: var(--color-primary);
+  color: var(--color-text);
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 15px rgba(97, 218, 251, 0.3);
+}
+
+.app-content {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.view-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.recent-jobs {
+  background: var(--color-surface);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  border: 1px solid var(--color-border);
+}
+
+.recent-jobs h3 {
+  color: var(--color-accent);
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 12px 15px;
+  transition: background 0.3s ease;
+}
+
+.job-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.job-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.job-id {
+  color: #61dafb;
+  font-weight: 600;
+  font-family: monospace;
+}
+
+.job-time {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+}
+
+.view-btn {
+  background: #61dafb;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  color: #282c34;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.view-btn:hover {
+  background: #4fa8c5;
+  transform: translateY(-1px);
+}
+
+.job-details {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px 0;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.job-details h3 {
+  color: #61dafb;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.detail-item {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+}
+
+.detail-item strong {
+  color: #61dafb;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.results-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.new-analysis-btn {
+  background: linear-gradient(135deg, #61dafb 0%, #4fa8c5 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 15px 30px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.new-analysis-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(97, 218, 251, 0.3);
+}
+
+.loading, .error {
+  padding: 40px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.error button {
+  background: #61dafb;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: #282c34;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.error button:hover {
+  background: #4fa8c5;
+  transform: translateY(-2px);
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .App-header {
+    padding: 15px;
+  }
+  
+  .app-title h1 {
+    font-size: 2.5rem;
+  }
+  
+  .app-title p {
+    font-size: 1rem;
+  }
+  
+  .navigation {
+    gap: 10px;
+  }
+  
+  .nav-btn {
+    padding: 10px 16px;
+    font-size: 0.8rem;
+  }
+  
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .job-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .job-info {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-title h1 {
+    font-size: 2rem;
+  }
+  
+  .navigation {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .nav-btn {
+    width: 100%;
+  }
+}

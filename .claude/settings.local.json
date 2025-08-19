@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(npx create-react-app:*)",
+      "Bash(npm start)",
+      "Bash(conda:*)",
+      "Bash(bash:*)",
+      "Bash(~/miniconda3/envs/weis-env/bin/python -c \"import weis; print(''WEIS 설치 완료''); print(''WEIS 경로:'', weis.__file__)\")",
+      "Bash(npm install:*)",
+      "mcp__sequential-thinking__sequentialthinking",
+      "Bash(grep:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
